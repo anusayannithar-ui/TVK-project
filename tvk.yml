@@ -1,0 +1,10 @@
+Project_name: TVK
+Debug_mode: true
+
+Contributers: 
+  -anusayannithar-ui
+
+
+Potential_enhancements:
+  -completing fastapi endpoints and adding db
+
